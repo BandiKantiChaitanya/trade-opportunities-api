@@ -42,7 +42,7 @@ app.include_router(analyze_router, tags=["Analysis"])
 async def root():
     return {
         "message": "Trade Opportunities API is running!",
-        "usage": "GET /analyze/{sector} with header X-API-Key: tradeapi2024",
+        "usage": "GET /analyze/{sector} with header X-API-Key: tradeapi2026",
         "example": "/analyze/pharmaceuticals",
         "docs": "/docs"
     }

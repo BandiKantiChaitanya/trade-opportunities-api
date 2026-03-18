@@ -15,15 +15,15 @@ A FastAPI service that analyzes Indian market sectors and returns structured tra
 ---
 
 
-## API Documentation
-Interactive Swagger UI available at:
-```
-http://localhost:8000/docs
-```
+## API USAGE
 
-ReDoc documentation available at:
+* **Interactive Swagger UI:** [Open Swagger UI](https://trade-opportunities-api-cv7n.onrender.com/docs)
+* **ReDoc documentation:** [Open ReDoc Docs](https://trade-opportunities-api-cv7n.onrender.com/redoc)
+
+### Authentication
+All requests require an API key passed as a header:
 ```
-http://localhost:8000/redoc
+X-API-Key: tradeapi2026
 ```
 ---
 
@@ -54,13 +54,7 @@ trade-opportunities-api/
 ```
 
 
-## API Usage
 
-### Authentication
-All requests require an API key passed as a header:
-```
-X-API-Key: tradeapi2024
-```
 
 ### Endpoint
 
